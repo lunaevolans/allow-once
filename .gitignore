@@ -1,0 +1,33 @@
+# Allow-Once is published as a prebuilt binary only.
+# NEVER commit source, keys, or the secret that seals the trial counters.
+
+# source (lives privately in the dev tree, never here)
+*.py
+*.pyc
+__pycache__/
+*.pyd
+
+# secrets and signing material - NEVER publish these
+*.b64
+*.key
+private_key*
+public_key*
+trial_secret*
+issued.json
+
+# build artifacts
+build/
+build_tmp/
+stage/
+dist/
+*.spec
+*.log
+
+# the binary is distributed as a GitHub Release asset, not committed to git
+Allow-Once.exe
+Allow-Once.exe.sha256
+
+# os / editor noise
+.DS_Store
+Thumbs.db
+settings.json

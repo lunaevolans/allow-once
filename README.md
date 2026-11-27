@@ -1,0 +1,143 @@
+# Allow-Once — approve Claude's permission prompts with one keypress, without leaving your game
+
+**Allow-Once** is a tiny Windows utility for people who run **Claude Code** (or
+Claude Desktop) agents in the background. When Claude raises an **"Allow once"**
+permission prompt, you approve it with a **single global hotkey** — the backtick
+key `` ` `` by default — *without alt-tabbing, without clicking, and without your
+game or full-screen app ever losing focus.*
+
+Keep playing. Keep working. Keep watching. Answer the prompt the instant it
+appears and go straight back to what you were doing.
+
+> **It does not click Allow for you.** You press the key — that *is* the point.
+> You keep the safety gate; you just answer it instantly from anywhere, so a long
+> agent run never drags you back to the keyboard. "Set and forget" means *set it
+> up once and forget the hassle* — not "it approves things on its own."
+
+---
+
+## Why
+
+Long autonomous agent runs are the whole appeal of Claude Code — you kick one
+off and step away to do something that takes your full attention. The catch: even
+with permission settings tuned, an **"Allow once"** prompt still shows up now and
+then, and answering it normally means alt-tabbing out of your game or app, losing
+focus, finding the window, clicking, and tabbing back.
+
+Allow-Once collapses all of that into **one keypress from anywhere**. Game while
+your code runs. Watch a movie while an agent refactors. Step away and stay in
+flow. One download, no installer.
+
+## Features
+
+- **One global hotkey** — default `` ` `` (backtick); fully remappable, including
+  modifier combos like `Ctrl+Alt+A`.
+- **Focus-safe** — it approves the prompt *without* stealing focus from your
+  foreground app, so borderless / windowed-fullscreen games never minimize.
+- **Finds the waiting prompt across sessions** — if the prompt is in a background
+  Claude session, it switches to it, approves, and switches back.
+- **Armed mode** — optionally watches for prompts and surfaces them (flashes the
+  taskbar, shows which session is waiting) so you never miss one.
+- **System tray** — runs quietly in the tray with live status; pause anytime.
+- **Fast** — a press lands in well under a quarter-second after warm-up.
+- **No installer** — a single `.exe`. Nothing to set up.
+- **Honest licensing** — a free 25-approval trial, then a one-time **$12** license.
+  Keys are **device-locked** and validated **offline** — no account, no telemetry.
+
+## Screenshots
+
+<!-- Add before publishing: a clean shot of the main window (listening) and one of
+     the hotkey chip / armed mode. Drop PNGs into screenshots/ with these names. -->
+
+![Allow-Once main window](screenshots/main.png)
+![Change the hotkey](screenshots/hotkey.png)
+
+## Download & run
+
+1. Grab the latest **`Allow-Once.exe`** from the
+   [**Releases**](https://github.com/lunaevolans/allow-once/releases/latest) page.
+2. Double-click it. There is nothing to install.
+3. Open Claude Code / Claude Desktop, and press `` ` `` whenever an **Allow once**
+   prompt appears. Click the key chip in the window to pick a different hotkey.
+
+**Requirements:** Windows 10 or 11, with Claude Desktop (or Claude Code in the
+desktop app) running. Works great with borderless / windowed-fullscreen games.
+
+### "Windows protected your PC" (SmartScreen)
+
+The binary is **not code-signed** (a signing certificate is a recurring cost this
+small tool doesn't carry yet), so Windows SmartScreen may warn on first run. That
+warning means *"unsigned,"* not *"malicious."* To run it: **More info → Run anyway.**
+
+If you'd rather verify the download first, check its SHA-256 against the value
+below:
+
+```
+SHA-256 (Allow-Once.exe):
+806601dc959a94c5079c308bca9696084723c25ebfab159bc23175559883bf4e
+```
+
+```powershell
+Get-FileHash .\Allow-Once.exe -Algorithm SHA256
+```
+
+## How it works (high level)
+
+Allow-Once uses the Windows **UI Automation** accessibility layer to find the
+Claude window's **"Allow once"** button and *invoke* it directly — the same way a
+screen reader activates a control — which is why it never has to bring the window
+to the foreground or move your mouse. The global hotkey is registered with
+Windows so it reaches the app even while a full-screen game is focused; if no
+prompt is waiting, your keypress passes straight through as a normal `` ` ``.
+
+The source is kept private; this repository distributes the built binary only.
+
+## Free trial & pricing
+
+- **Free trial:** the first **25 approvals** work with no license, so you can
+  confirm it does the job on your machine before paying.
+- **Full license: $12**, one-time. No subscription. Pay once, use it forever on
+  that device.
+- Licenses are **device-locked** and checked **offline** — the app never phones
+  home and collects nothing about you.
+
+## How to buy / activate
+
+1. Run the exe and use your free approvals. When they're up, the **purchase
+   window** appears showing the current price, the payment addresses, and **your
+   device ID**.
+2. Pay the shown amount in **BTC, LTC, ETH, or USDT (ERC-20)** to the address in
+   the app.
+3. Send your **transaction ID** and **device ID** to **`Discord: lunaevolans`**.
+   Because the addresses are shared, fulfillment is manual — this contact step is
+   how your payment is matched to you.
+4. You'll receive a **license key**. Paste it into the purchase window and click
+   **Activate**. Done — it's unlocked on that device.
+
+Crypto payments are final and non-refundable. A re-issue for a new or reinstalled
+PC is available on request.
+
+## Is this safe?
+
+- It **reads and clicks one button** (the Claude permission prompt you chose to
+  answer). It does not read your screen, log keystrokes, or send data anywhere.
+- It is **unsigned**, so expect a SmartScreen prompt — verify the SHA-256 above
+  if you want certainty about what you downloaded.
+- It stores only a small license/trial record locally (in `%APPDATA%`); uninstall
+  by deleting the exe and the `Allow-Once` folder there.
+- **No claims of being uncrackable.** It's a convenience tool with a light
+  license gate, nothing more.
+
+## Keywords
+
+Claude Code, Claude Desktop, permission prompt, Allow once, approve prompts,
+global hotkey, background AI agent, agent approvals, AFK coding, multitask, game
+while coding, keep focus, no alt-tab, borderless fullscreen, Windows developer
+utility, productivity, one keypress, system tray, long-running agents, step away,
+unattended coding.
+
+## License
+
+Proprietary. Copyright © 2026 **Mune**. "Allow-Once" is a trademark of Mune.
+See [LICENSE](LICENSE). This is **not** open-source software; the repository
+ships a prebuilt binary and does not include source code.
