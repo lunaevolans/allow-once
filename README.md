@@ -6,8 +6,10 @@ permission prompt, you approve it with a **single global hotkey** — the backti
 key `` ` `` by default — *without alt-tabbing, without clicking, and without your
 game or full-screen app ever losing focus.*
 
-Keep playing. Keep working. Keep watching. Answer the prompt the instant it
-appears and go straight back to what you were doing.
+Keep playing. Keep working. Keep watching. A prompt pops, you tap one key
+without ever looking away, and your agent keeps moving. It's the fastest way
+there is to clear an approval — and the only one that never breaks your focus or
+pulls you out of full-screen.
 
 ---
 
