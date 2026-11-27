@@ -9,11 +9,6 @@ game or full-screen app ever losing focus.*
 Keep playing. Keep working. Keep watching. Answer the prompt the instant it
 appears and go straight back to what you were doing.
 
-> **It does not click Allow for you.** You press the key — that *is* the point.
-> You keep the safety gate; you just answer it instantly from anywhere, so a long
-> agent run never drags you back to the keyboard. "Set and forget" means *set it
-> up once and forget the hassle* — not "it approves things on its own."
-
 ---
 
 ## Why
