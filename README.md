@@ -33,18 +33,33 @@ flow. One download, no installer.
   foreground app, so borderless / windowed-fullscreen games never minimize.
 - **Finds the waiting prompt across sessions** — if the prompt is in a background
   Claude session, it switches to it, approves, and switches back.
-- **Armed mode** — optionally watches for prompts and surfaces them (flashes the
-  taskbar, shows which session is waiting) so you never miss one.
+- **AUTO mode (optional, off by default)** — instead of pressing the key, let
+  Allow-Once detect prompts and approve them automatically, hands-free. It clicks
+  Allow *for* you, so only switch it on when you're happy for the run to proceed
+  unattended (see [Two ways to approve](#two-ways-to-approve)).
 - **System tray** — runs quietly in the tray with live status; pause anytime.
 - **Fast** — a press lands in well under a quarter-second after warm-up.
 - **No installer** — a single `.exe`. Nothing to set up.
 - **Honest licensing** — a free 25-approval trial, then a one-time **$12** license.
   Keys are **device-locked** and validated **offline** — no account, no telemetry.
 
+## Two ways to approve
+
+Allow-Once does **not** auto-approve by default. You choose which mode you run:
+
+- **Manual (default):** the prompt waits; you press the hotkey to approve it. You
+  stay the one in the loop — you just answer instantly from anywhere, without
+  leaving your game or losing focus.
+- **AUTO mode (optional):** Allow-Once approves prompts on its own, with no
+  keypress, until you switch it off. That's genuinely hands-free — and it means
+  the permission prompt, which is a confirmation step, gets answered *without*
+  you. Turn it on when you trust the run to proceed unattended; leave it off when
+  you want to okay each action yourself.
+
 ## Screenshots
 
-<!-- Add before publishing: a clean shot of the main window (listening) and one of
-     the hotkey chip / armed mode. Drop PNGs into screenshots/ with these names. -->
+<!-- Add before publishing: a clean shot of the main window and one of the hotkey
+     chip / AUTO mode. Drop PNGs into screenshots/ with these names. -->
 
 ![Allow-Once main window](screenshots/main.png)
 ![Change the hotkey](screenshots/hotkey.png)
