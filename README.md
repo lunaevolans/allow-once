@@ -137,8 +137,6 @@ PC is available on request.
   if you want certainty about what you downloaded.
 - It stores only a small license/trial record locally (in `%APPDATA%`); uninstall
   by deleting the exe and the `Allow-Once` folder there.
-- **No claims of being uncrackable.** It's a convenience tool with a light
-  license gate, nothing more.
 
 ## Keywords
 
